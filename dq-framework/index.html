@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data Quality Framework References</title>
+<style>
+/* plan: one narrow reading column; numbered reference rows; slate-blue ink with a rust accent taken from the poster */
+:root{--bg:#f6f7f8;--card:#ffffff;--ink:#172f3e;--muted:#566b78;--accent:#a9552f;--blue:#3d6074;--line:#d9dfe3;
+  --body:"Source Sans 3",-apple-system,"Segoe UI",Arial,sans-serif;--display:"Source Serif 4",Georgia,serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#10191f;--card:#18242c;--ink:#e6edf1;--muted:#9fb1bc;--accent:#e39a76;--blue:#8fb8cf;--line:#2c3c47;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#10191f;--card:#18242c;--ink:#e6edf1;--muted:#9fb1bc;--accent:#e39a76;--blue:#8fb8cf;--line:#2c3c47;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.5}
+main{max-width:44rem;margin:0 auto;padding:28px 18px 48px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+header p{margin:0}
+.kicker{color:var(--accent);font-weight:600;font-size:.85rem;letter-spacing:.08em;text-transform:uppercase}
+h1{font-family:var(--display);font-weight:600;font-size:1.7rem;line-height:1.2;margin:.35rem 0 .6rem;text-wrap:balance}
+.by{color:var(--muted);font-size:.95rem}
+.note{margin:1.1rem 0 0;padding:.75rem .9rem;background:var(--card);border:1px solid var(--line);border-radius:8px;font-size:.95rem;color:var(--muted)}
+ol{list-style:none;margin:1.4rem 0 0;padding:0;display:flex;flex-direction:column;gap:10px}
+li{display:grid;grid-template-columns:2.2rem 1fr;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:.8rem .9rem}
+.num{font-variant-numeric:tabular-nums;font-weight:600;color:var(--blue);font-size:1.05rem}
+li p{margin:0}
+.label{font-weight:600}
+.cite{color:var(--ink);font-size:.97rem;margin-top:.15rem;overflow-wrap:anywhere}
+li a{display:inline-block;margin-top:.3rem;color:var(--accent);font-size:.92rem;overflow-wrap:anywhere}
+li a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;1,400&family=Source+Serif+4:wght@600&display=swap">
+</head>
+<body>
+<main>
+<header>
+  <p class="kicker">Poster and presentation references</p>
+  <h1>Data Quality Framework for Pathology Report Text</h1>
+  <p class="by">Theories, frameworks, and models explored. Yian Hu, BMI 7302, Fall 2026, McWilliams School of Biomedical Informatics at UTHealth Houston.</p>
+  <p class="note">References 1 to 12 are numbered as cited on the poster. The presentation cites the same sources by author and year. Reference 13 is cited in the paper only.</p>
+</header>
+<ol>
+    <li id="ref-1">
+      <span class="num">1</span>
+      <div>
+        <p class="label">Harmonized data quality framework</p>
+        <p class="cite">Kahn, M. G., Callahan, T. J., Barnard, J., Bauck, A. E., Brown, J., Davidson, B. N., Estiri, H., Goerg, C., Holve, E., Johnson, S. G., Liaw, S.-T., Hamilton-Lopez, M., Meeker, D., Ong, T. C., Ryan, P., Shang, N., Weiskopf, N. G., Weng, C., Zozus, M. N., &amp; Schilling, L. (2016). A harmonized data quality assessment terminology and framework for the secondary use of electronic health record data. <em>eGEMs</em>, <em>4</em>(1), Article 1244.</p>
+        <a href="https://doi.org/10.13063/2327-9214.1244">doi:10.13063/2327-9214.1244</a>
+      </div>
+    </li>
+    <li id="ref-2">
+      <span class="num">2</span>
+      <div>
+        <p class="label">Dimensions and methods of EHR data quality assessment</p>
+        <p class="cite">Weiskopf, N. G., &amp; Weng, C. (2013). Methods and dimensions of electronic health record data quality assessment: Enabling reuse for clinical research. <em>Journal of the American Medical Informatics Association</em>, <em>20</em>(1), 144–151.</p>
+        <a href="https://doi.org/10.1136/amiajnl-2011-000681">doi:10.1136/amiajnl-2011-000681</a>
+      </div>
+    </li>
+    <li id="ref-3">
+      <span class="num">3</span>
+      <div>
+        <p class="label">Data quality from the data consumer&#x27;s perspective</p>
+        <p class="cite">Wang, R. Y., &amp; Strong, D. M. (1996). Beyond accuracy: What data quality means to data consumers. <em>Journal of Management Information Systems</em>, <em>12</em>(4), 5–33.</p>
+        <a href="https://doi.org/10.1080/07421222.1996.11518099">doi:10.1080/07421222.1996.11518099</a>
+      </div>
+    </li>
+    <li id="ref-4">
+      <span class="num">4</span>
+      <div>
+        <p class="label">Text preprocessing for pathology vision-language models</p>
+        <p class="cite">Lucassen, R. T., van de Luijtgaarden, T., Moonemans, S. P. J., Breimer, G. E., Blokx, W. A. M., &amp; Veta, M. (2026). On the importance of text preprocessing for multimodal representation learning and pathology report generation. <em>Proceedings of Machine Learning Research</em>, <em>316</em>, 1–11.</p>
+        <a href="https://proceedings.mlr.press/v316/lucassen26a.html">proceedings.mlr.press/v316/lucassen26a.html</a>
+      </div>
+    </li>
+    <li id="ref-5">
+      <span class="num">5</span>
+      <div>
+        <p class="label">Taxonomy of multimodal machine learning</p>
+        <p class="cite">Baltrušaitis, T., Ahuja, C., &amp; Morency, L.-P. (2019). Multimodal machine learning: A survey and taxonomy. <em>IEEE Transactions on Pattern Analysis and Machine Intelligence</em>, <em>41</em>(2), 423–443.</p>
+        <a href="https://doi.org/10.1109/TPAMI.2018.2798607">doi:10.1109/TPAMI.2018.2798607</a>
+      </div>
+    </li>
+    <li id="ref-6">
+      <span class="num">6</span>
+      <div>
+        <p class="label">Sociotechnical model for health information technology</p>
+        <p class="cite">Sittig, D. F., &amp; Singh, H. (2010). A new sociotechnical model for studying health information technology in complex adaptive healthcare systems. <em>Quality and Safety in Health Care</em>, <em>19</em>(Suppl. 3), i68–i74.</p>
+        <a href="https://doi.org/10.1136/qshc.2010.042085">doi:10.1136/qshc.2010.042085</a>
+      </div>
+    </li>
+    <li id="ref-7">
+      <span class="num">7</span>
+      <div>
+        <p class="label">TCGA-Reports</p>
+        <p class="cite">Kefeli, J., &amp; Tatonetti, N. (2024). TCGA-Reports: A machine-readable pathology report resource for benchmarking text-based AI models. <em>Patterns</em>, <em>5</em>(3), Article 100933.</p>
+        <a href="https://doi.org/10.1016/j.patter.2024.100933">doi:10.1016/j.patter.2024.100933</a>
+      </div>
+    </li>
+    <li id="ref-8">
+      <span class="num">8</span>
+      <div>
+        <p class="label">HistGen</p>
+        <p class="cite">Guo, Z., Ma, J., Xu, Y., Wang, Y., Wang, L., &amp; Chen, H. (2024). HistGen: Histopathology report generation via local-global feature encoding and cross-modal context interaction. In <em>Medical image computing and computer assisted intervention – MICCAI 2024</em> (pp. 189–199). Springer.</p>
+        <a href="https://doi.org/10.1007/978-3-031-72083-3_18">doi:10.1007/978-3-031-72083-3_18</a>
+      </div>
+    </li>
+    <li id="ref-9">
+      <span class="num">9</span>
+      <div>
+        <p class="label">WsiCaption</p>
+        <p class="cite">Chen, P., Li, H., Zhu, C., Zheng, S., Shui, Z., &amp; Yang, L. (2024). WsiCaption: Multiple instance generation of pathology reports for gigapixel whole-slide images. In <em>Medical image computing and computer assisted intervention – MICCAI 2024</em> (pp. 546–556). Springer.</p>
+        <a href="https://doi.org/10.1007/978-3-031-72083-3_51">doi:10.1007/978-3-031-72083-3_51</a>
+      </div>
+    </li>
+    <li id="ref-10">
+      <span class="num">10</span>
+      <div>
+        <p class="label">TITAN</p>
+        <p class="cite">Ding, T., Wagner, S. J., Song, A. H., Chen, R. J., Lu, M. Y., Zhang, A., Vaidya, A. J., Jaume, G., Shaban, M., Kim, A., Williamson, D. F. K., Robertson, H., Chen, B., Almagro-Pérez, C., Doucet, P., Sahai, S., Chen, C., Chen, C. S., Komura, D., . . . Mahmood, F. (2025). A multimodal whole-slide foundation model for pathology. <em>Nature Medicine</em>, <em>31</em>(11), 3749–3761.</p>
+        <a href="https://doi.org/10.1038/s41591-025-03982-3">doi:10.1038/s41591-025-03982-3</a>
+      </div>
+    </li>
+    <li id="ref-11">
+      <span class="num">11</span>
+      <div>
+        <p class="label">PathBench</p>
+        <p class="cite">Sun, Y., Wu, H., Zhu, C., Si, Y., Chen, Q., Zhang, Y., Zhang, K., Li, J., Cai, J., Wang, Y., Sun, L., Lin, T., &amp; Yang, L. (2025). PathBench: Advancing the benchmark of large multimodal models for pathology image understanding at patch and whole slide level. <em>IEEE Transactions on Medical Imaging</em>, <em>44</em>(10), 4087–4097.</p>
+        <a href="https://doi.org/10.1109/TMI.2025.3584857">doi:10.1109/TMI.2025.3584857</a>
+      </div>
+    </li>
+    <li id="ref-12">
+      <span class="num">12</span>
+      <div>
+        <p class="label">CAP colon and rectum resection protocol</p>
+        <p class="cite">College of American Pathologists. (2025). <em>Protocol for the examination of resection specimens from patients with primary carcinoma of the colon and/or rectum</em> (Version 4.4.0.1).</p>
+        <a href="https://documents.cap.org/protocols/ColoRectal_4.4.0.1.REL_CAPCP.pdf">documents.cap.org/protocols/ColoRectal_4.4.0.1.REL_CAPCP.pdf</a>
+      </div>
+    </li>
+    <li id="ref-13">
+      <span class="num">13</span>
+      <div>
+        <p class="label">Language models for structured data extraction in pathology</p>
+        <p class="cite">Grothey, B., Odenkirchen, J., Brkic, A., Schömig-Markiefka, B., Quaas, A., Büttner, R., &amp; Tolkach, Y. (2025). Comprehensive testing of large language models for extraction of structured data in pathology. <em>Communications Medicine</em>, <em>5</em>(1), Article 96.</p>
+        <a href="https://doi.org/10.1038/s43856-025-00808-8">doi:10.1038/s43856-025-00808-8</a>
+      </div>
+    </li>
+</ol>
+</main>
+</body>
+</html>
